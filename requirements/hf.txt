@@ -1,0 +1,21 @@
+# HF_PY: harness/, analysis/, gdn_pure/, kernels/, calibration, RULER data.  Python 3.12, CUDA 12.8.
+#   pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements/hf.txt
+#   pip install --no-build-isolation causal-conv1d==1.6.2.post1 mamba-ssm==2.3.2.post1
+torch==2.10.0
+triton==3.6.0
+transformers==5.16.1
+tokenizers==0.23.2
+huggingface_hub==1.30.0
+accelerate==1.14.0
+safetensors==0.8.0
+datasets==5.0.1
+numpy==2.5.2
+einops==0.8.2
+sentencepiece==0.2.2
+flash-linear-attention==0.6.0
+cupy-cuda12x==14.2.0
+# RULER data generation (scripts/ruler/prepare.sh)
+nltk==3.10.3
+wonderwords==3.0.1
+zstandard==0.25.0

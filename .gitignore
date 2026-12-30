@@ -1,0 +1,17 @@
+# script outputs (artifacts needed by the scripts are tracked under results/)
+results/analysis/
+results/appendix*/
+results/aime26/
+results/calib/
+results/fig5/
+results/fig8/
+results/kl_texts/
+results/ruler/
+results/table*/
+models/
+data/
+__pycache__/
+*.pyc
+# internal bookkeeping (not released)
+MANIFEST_src.tsv
+venvs/

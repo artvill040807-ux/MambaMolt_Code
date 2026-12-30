@@ -1,0 +1,8 @@
+# QUANT_PY: NVFP4A16 checkpoint export (serving/quant_nvfp4.py, serving/quant_qwen_nvfp4.py).  Python 3.13.
+#   pip install -r requirements/quant.txt
+torch==2.8.0
+transformers==4.56.2
+huggingface_hub==0.36.2
+compressed-tensors==0.11.0
+safetensors==0.8.0
+numpy==2.2.6

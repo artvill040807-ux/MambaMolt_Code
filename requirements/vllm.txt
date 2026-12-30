@@ -1,0 +1,17 @@
+# VLLM_PY: serving/ (MambaMolt and Dense on vLLM).  Python 3.12, CUDA 13.0.
+#   pip install -r requirements/vllm.txt
+vllm==0.32.0
+torch==2.13.0
+triton==3.7.1
+transformers==5.19.0
+tokenizers==0.23.3
+huggingface_hub==2.3.0
+compressed-tensors==0.17.0
+flashinfer-python==0.7.0.post1
+safetensors==0.8.0
+datasets==5.1.0
+numpy==2.3.5
+einops==0.8.2
+sentencepiece==0.2.2
+cupy-cuda13x==14.2.0
+math-verify==0.9.0
